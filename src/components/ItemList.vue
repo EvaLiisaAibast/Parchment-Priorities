@@ -1,5 +1,5 @@
 <script setup>
-import { importanceInfo } from './importance.js';
+import { importanceInfo } from '../importance.js';
 
 const props = defineProps(['items', 'title']);
 
