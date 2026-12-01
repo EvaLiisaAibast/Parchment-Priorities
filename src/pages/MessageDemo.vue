@@ -9,7 +9,7 @@ const sizes = ['small', 'normal', 'medium', 'large'];
   <main class="demo">
     <h1 class="demo-title">Message</h1>
     <p class="demo-intro">
-      Bulma <code>message</code> elemendist tehtud korduvkasutatav komponent. Pärangud
+      Bulma <code>message</code> elemendist tehtud korduvkasutatav komponent. Propsid
       <code>color</code> ja <code>size</code> on valideeritud, sisu tuleb slotist.
     </p>
 
@@ -27,7 +27,7 @@ const sizes = ['small', 'normal', 'medium', 'large'];
       <div class="demo-list">
         <Message v-for="size in sizes" :key="size" color="info" :size="size">
           <template #title><code>size="{{ size }}"</code></template>
-          Sama komponent, ainult suuruse pärang muutub.
+          Sama komponent, ainult suuruse prop muutub.
         </Message>
       </div>
     </section>
@@ -38,7 +38,7 @@ const sizes = ['small', 'normal', 'medium', 'large'];
         <Message color="success">
           <template #title>Pealkirja slot</template>
           <p>
-            Tekst ei ole pärang, vaid vaikimisi slot. Seetõttu võib sees olla ükskõik milline
+            Tekst ei ole prop, vaid vaikimisi slot. Seetõttu võib sees olla ükskõik milline
             märgendus:
           </p>
           <ul class="demo-slot-list">
@@ -55,7 +55,7 @@ const sizes = ['small', 'normal', 'medium', 'large'];
     </section>
 
     <section class="demo-props">
-      <h2>Pärangud</h2>
+      <h2>Propsid</h2>
       <dl>
         <div>
           <dt>color — vaikimisi <code>dark</code></dt>

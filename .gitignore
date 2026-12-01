@@ -1,2 +1,24 @@
 # Freebuff workspace metadata (local app bookkeeping; not project code)
 .freebuff
+
+# dependencies
+node_modules
+
+# build output
+dist
+out
+
+# instructor material, not part of the project
+INSA_html
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# IDE / OS
+.idea
+.DS_Store
+
+# logs
+*.log
